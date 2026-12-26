@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#103f34"/>
+<circle cx="977" cy="209" r="152" fill="#f9d79c"/>
+<path fill="#36715b" d="M430 520Q700 200 880 338T1200 254V630H430"/>
+<path fill="#72a58a" d="M500 480Q800 420 1200 435V630H500"/>
+<path stroke="#ffebc9" stroke-width="5" d="M675 475h70m32 0h75m240-15h63m-142 36h130M765 505h46"/>
+<g stroke="#e45139" fill="none">
+<path stroke-width="7" d="M595 385Q690 372 756 221Q902 500 1040 108Q1110 280 1210 301"/>
+<path stroke-width="4" d="M670 350v54m42-96v92m85-113v100m43-66v60m43-56v52m43-75v70m43-118v110m32-163v161m92-155v140m43-92v87m41-62v57"/>
+<path stroke-width="14" d="M741 453V210m30 243V210m-30 23h30m-30 42h30m-30 43h30m-30 43h30"/>
+<path stroke-width="21" d="M1016 465V88m48 377V88m-48 30h48m-48 59h48m-48 59h48m-48 59h48m-48 60h48m-48 60h48M591 416l620-88"/>
+</g>
+<path fill="#205542" d="M0 500Q338 401 701 527Q889 570 1200 478V630H0"/>
+<path stroke="#f9edcf" stroke-width="7" fill="none" d="M0 589Q330 514 660 577T1200 558"/>
+<g fill="#fff2d8" font-family="Helvetica Neue,Arial" font-weight="bold">
+<text x="66" y="100" font-size="30" letter-spacing="5">SAN FRANCISCO</text>
+<text x="60" y="239" font-size="106" letter-spacing="-5">Street Sweep</text>
+<text x="60" y="346" font-size="114" letter-spacing="-5">Guard</text>
+<text x="67" y="406" font-size="34" font-weight="500">Street cleaning reminders</text>
+</g>
+<g transform="translate(674 393)">
+<path fill="#fff0cf" d="M4 138V93Q4 69 35 68L85 64L133 9Q141 0 162 0H282Q301 0 316 16L356 62L421 76Q450 82 450 106V138Z"/>
+<path fill="#103f34" d="M108 64l40-47h64v47zm120 0V17h53q10 0 17 9l32 38z"/>
+<path stroke="#ce392b" stroke-width="13" d="M4 94h34m-34 27h446"/>
+<g fill="#ffebc9" stroke="#0a2b26" stroke-width="24"><circle cx="88" cy="136" r="31"/><circle cx="360" cy="136" r="31"/></g></g>
+<g transform="translate(556 482)"><circle r="72" fill="#c8312b" stroke="#fff0cf" stroke-width="7"/><path d="M0-43V0L31 15" fill="none" stroke="#fff0cf" stroke-width="11" stroke-linecap="round"/></g>
+</svg>

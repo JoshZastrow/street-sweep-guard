@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Street Sweep Guard · San Francisco</title>
+<meta name="description" content="Set up street cleaning reminders for San Francisco on your iPhone. One Shortcut, three steps.">
+<meta property="og:title" content="Street Sweep Guard">
+<meta property="og:description" content="Get a reminder one hour before street cleaning in San Francisco.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://joshzastrow.github.io/street-sweep-guard/">
+<meta property="og:image" content="https://joshzastrow.github.io/street-sweep-guard/card.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Street Sweep Guard · San Francisco street cleaning reminders">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6efdf;color:#203c32;font:17px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+main{max-width:990px;margin:auto;padding:32px 22px 60px}
+header,article{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:40px}
+img{display:block;width:100%;border-radius:22px}header{padding-bottom:32px}
+small{font-weight:750;letter-spacing:.09em;font-size:12px;color:#a22c30}
+h1,h2{color:#103f34;line-height:1.13;letter-spacing:-.035em;margin:10px 0}
+h1{font-size:clamp(30px,4vw,44px)}h2{font-size:23px}p{margin:8px 0 15px}
+section,details,footer{border-top:1px solid #d2c9b5;padding:14px 0}
+section{padding-left:46px;position:relative}section:before{content:attr(data-step);position:absolute;left:0;top:20px;color:white;background:#a22c30;border-radius:50%;width:33px;text-align:center;line-height:33px;font-weight:700}
+a{color:#10503a}a.btn{display:block;background:#103f34;color:white;font-weight:650;text-align:center;text-decoration:none;border-radius:14px;padding:13px 8px;margin:10px 0}
+a.btn:hover{background:#21654e}summary{cursor:pointer;font-weight:650}aside{border:1px solid #d2c9b5;border-radius:24px;overflow:hidden}footer{font-size:15px}button[hidden]{display:none}button{display:block;margin:0 auto 14px;background:none;color:#103f34;border:0;text-decoration:underline;font:inherit;cursor:pointer;min-height:44px}
+@media(max-width:740px){header,article{display:block}main{max-width:520px;padding:16px 16px 36px}header img{margin-bottom:18px}header{padding-bottom:7px}aside{margin-bottom:24px}section{padding-left:41px}}
+</style>
+</head>
+<body><main>
+<header><img src="card.png" width="1200" height="630" style="height:auto" alt="A parked car by the Golden Gate Bridge at sunset">
+<div><small>IPHONE · iOS 26.3+ · CARPLAY · BETA</small>
+<h1>Street Sweep Guard</h1>
+<p>When CarPlay disconnects, your iPhone checks the San Francisco street cleaning schedule. If it can identify your curb, it sets a reminder for one hour before cleaning.</p></div></header>
+<article><div>
+<section data-step="1"><h2>Install Scriptable</h2><p>Open Scriptable once on your iPhone. If you have it, check for updates.</p>
+<a class="btn" href="https://apps.apple.com/us/app/scriptable/id1405459188">Get Scriptable on the App Store ↗</a></section>
+<section data-step="2"><h2>Add and run the Shortcut</h2>
+<a class="btn" href="https://www.icloud.com/shortcuts/c9465f88574e4bcdba7c9c7354b746a2">Get Street Sweep Guard ↗</a>
+<p>Tap <b>Add Shortcut</b>. In Shortcuts, tap ▶ on Street Sweep Guard. Choose <b>Always Allow</b> for Scriptable. Allow precise location and Reminders.</p>
+<p>Wait two minutes. Look for <b>TEST · Street Sweep Guard</b> in Reminders.</p></section>
+<section data-step="3"><h2>Turn on automatic reminders</h2>
+<p><b>iOS 27</b> · On your iPhone, open Street Sweep Guard in Shortcuts. Tap <b>Edit</b>. Tap the arrow beside <b>Disconnected</b>. Turn on <b>Enabled</b>.</p>
+<details><summary>Using iOS 26?</summary><p>In Shortcuts, tap Automation → + → CarPlay. Select Disconnects and Run Immediately. Tap Next and choose Street Sweep Guard.</p></details>
+</section></div>
+<aside><img id="guide" src="setup.gif" alt="Animated guide to the three setup steps described on this page"><button hidden id="toggle" type="button">Pause guide</button></aside></article>
+<footer><b>Always check posted signs.</b> The schedule can change. After you park, open Scriptable → Street Sweep Guard → Check status. Confirm the street and time.</footer>
+<details>
+          <summary>Do you have the old version?</summary>
+          <p>
+            Turn off the old Update Parking automation. Use the new Shortcut
+            with the CarPlay trigger. If setup reports a script conflict, rename
+            your old script in Scriptable. Run the new Shortcut again.
+          </p>
+        </details>
+        <details>
+          <summary>How do I stop reminders?</summary>
+          <p>
+            Open Street Sweep Guard in Scriptable. Tap
+            <b>Cancel parking reminder</b> to cancel one alert. Tap
+            <b>Pause and clear alerts</b> to stop updates. Tap <b>Resume</b> to
+            start again.
+          </p>
+          <p>
+            To uninstall, delete the Shortcut first. In Scriptable, select
+            <b>Remove parking data</b>. Then delete the script.
+          </p>
+        </details>
+        <details>
+          <summary>What does the test check?</summary>
+          <p>
+            The test checks reminder delivery. It does not test CarPlay. Each
+            later run checks your parking location. If the phone cannot identify
+            the curb, an old reminder can stay active. Check posted signs. Use
+            Pacific time.
+          </p>
+          <p>
+            The script saves your last confirmed parking location on your phone.
+            Apple can sync reminders. The
+            <a href="https://data.sf.gov/d/yhqp-riqs">city schedule</a> does not
+            update automatically.
+          </p>
+        </details>
+      
+</main>
+<script>
+const guide=document.querySelector('#guide'),button=document.querySelector('#toggle');
+let still;
+function toggle(){
+ if(still){still.remove();guide.style.display='block';still=null;button.textContent='Pause guide';return}
+ const c=document.createElement('canvas');c.width=guide.naturalWidth;c.height=guide.naturalHeight;
+ c.getContext('2d').drawImage(guide,0,0);still=c;c.style.width='100%';guide.before(c);guide.style.display='none';button.textContent='Play guide'
+}
+window.addEventListener('load',()=>{button.hidden=false;button.onclick=toggle;if(matchMedia('(prefers-reduced-motion: reduce)').matches)toggle()})
+</script></body></html>
